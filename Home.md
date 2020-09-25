@@ -24,7 +24,6 @@ optional:
 11) Editor (configurable)
 12) Italic text (configurable)
 13) Actions Menu (configurable)
-`
 
 ## Config file Location and Configuration
 
@@ -42,3 +41,11 @@ optional:
 10) "actions_menu" for actions menu can be set to (true | false)
 #
 Location: /home/yourusername/.config/leafterm/leafterm.conf
+
+## ScreenShots
+
+![screenshot1](https://user-images.githubusercontent.com/64798467/94270392-3f1bd580-ff40-11ea-9c2d-bdfeeeba1662.jpeg)
+#
+![screenshot2](https://user-images.githubusercontent.com/64798467/94270422-4a6f0100-ff40-11ea-810a-d207d231247a.jpeg)
+#
+![screenshot3](https://user-images.githubusercontent.com/64798467/94270464-5bb80d80-ff40-11ea-9c95-908a15dd6a58.jpeg)
