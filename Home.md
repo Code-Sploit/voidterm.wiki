@@ -1,4 +1,4 @@
-Welcome to the leafterm wiki!
+### Welcome to the leafterm wiki!
 
 ## Installation:
 
