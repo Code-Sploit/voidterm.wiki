@@ -16,6 +16,15 @@ optional:
 3) Default Shell (configurable)
 4) Color Scheme (configurable)
 5) Fontsize (configurable)
+6) FontFamily (configurable)
+7) Copy (shortcut is Ctrl-C) (non-configurable)
+8) Paste (shortcut is Ctrl-V) (non-configurable)
+9) Bold text (configurable)
+10) Scrollbar
+11) Editor (configurable)
+12) Italic text (configurable)
+13) Actions Menu (configurable)
+`
 
 ## Config file Location and Configuration
 
@@ -33,13 +42,3 @@ optional:
 10) "actions_menu" for actions menu can be set to (true | false)
 #
 Location: /home/yourusername/.config/leafterm/leafterm.conf
-
-6) FontFamily (configurable)
-7) Copy (shortcut is Ctrl-C) (non-configurable)
-8) Paste (shortcut is Ctrl-V) (non-configurable)
-9) Bold text (configurable)
-10) Scrollbar
-11) Editor (configurable)
-12) Italic text (configurable)
-13) Actions Menu (configurable)
-`
