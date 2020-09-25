@@ -11,7 +11,6 @@ optional:
 ## Utilities
 ### Will be updated with each new version release.
 
-`
 1) Config Parser
 2) Opacity (configurable)
 3) Default Shell (configurable)
