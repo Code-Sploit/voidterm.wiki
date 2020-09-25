@@ -2,9 +2,7 @@ Welcome to the leafterm wiki!
 
 ## Installation:
 
-`cmake .`
-#
-`make`
+`cmake . && make -j4`
 #
 optional:
 #
