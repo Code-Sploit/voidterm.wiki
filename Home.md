@@ -1,4 +1,4 @@
-# Welcome to the leafterm wiki!
+# Welcome to the voidterm wiki!
 
 ## Installation:
 
@@ -40,7 +40,7 @@ optional:
 9) "editor" for default editor value can be set to any installed editor, aslong you give the full path value
 10) "actions_menu" for actions menu can be set to (true | false)
 #
-Location: /home/yourusername/.config/leafterm/leafterm.conf
+Location: /home/yourusername/.config/voidterm/voidterm.conf
 
 ## ScreenShots
 
